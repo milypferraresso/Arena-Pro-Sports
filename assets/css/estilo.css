@@ -1,0 +1,261 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* FUNDO DO SITE */
+body {
+    background-color: white;
+    color: black;
+    padding: 15px;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #1565C0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: white;
+}
+
+/* MENU */
+nav ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav li {
+    display: inline-block;
+    margin: 5px 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #1565C0;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #1976D2;
+    margin: 15px 0 10px;
+}
+
+/* SEÇÕES */
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+/* TEXTOS */
+p {
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* LISTAS */
+ul, ol {
+    margin-left: 30px;
+    line-height: 1.8;
+}
+
+/* GLOSSÁRIO */
+dt {
+    color: #1565C0;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+/* LINHAS */
+hr {
+    border: 1px solid #1565C0;
+    margin: 20px 0;
+}
+
+/* TABELAS */
+table {
+    width: 80%;
+    border-collapse: collapse;
+    margin: 15px auto;
+    background-color: white;
+}
+
+/* CÉLULAS */
+th, td {
+    border: 1px solid #1565C0;
+    padding: 10px;
+    text-align: center;
+    color: black;
+}
+
+/* CABEÇALHO DAS TABELAS */
+th {
+    background-color: #1976D2;
+    color: white;
+}
+
+/* FORMULÁRIO */
+.secao-cadastro {
+    background-color: white;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.titulo-secao span,
+.secao-contato span {
+    color: #1565C0;
+    font-weight: bold;
+}
+
+.divisor {
+    margin: 10px auto;
+    width: 80%;
+}
+
+fieldset {
+    border: 1px solid #1565C0;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend {
+    color: #1565C0;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #1565C0;
+    background-color: white;
+    color: black;
+}
+
+.campo input[type="radio"],
+.campo input[type="checkbox"] {
+    width: auto;
+}
+
+.campo .opcao {
+    display: block;
+    margin: 10px 0;
+}
+
+.pergunta {
+    font-weight: bold;
+}
+
+/* BOTÕES */
+.botoes-formulario {
+    margin-top: 20px;
+}
+
+.botao-principal,
+.botao-reset {
+    display: inline-block;
+    padding: 12px 20px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.botao-principal {
+    background-color: #1565C0;
+    color: white;
+}
+
+.botao-reset {
+    background-color: #777777;
+    color: white;
+}
+
+/* CONTATO */
+.secao-contato {
+    text-align: center;
+    background-color: white;
+    padding: 30px;
+}
+
+.secao-contato h2 {
+    color: #1565C0;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #1565C0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer p {
+    color: white;
+}
+
+/* AJUSTE PARA CELULAR */
+@media (max-width: 700px) {
+
+    body {
+        padding: 8px;
+    }
+
+    nav li {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+}
